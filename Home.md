@@ -6,15 +6,15 @@ The only purpose of this wiki is to show the upcoming features.
 Todo
 ----
 ##### Very High priority
-- [ ] Proxying GitHub API through website server
-- [ ] Merging the view bug fixes in the openshift branch
-
-##### High priority
-- [ ] Syncing completed assignments 
+- [x] Proxying GitHub API through website server
+- [x] Merging the view bug fixes in the openshift branch
 - [ ] Modifying assignments
     - [ ] And syncing those modifications
 - [ ] Showing modifications inside assignments in list and calendar view
     - [ ] Button to show what had been changed between the two versions
+
+##### High priority
+- [ ] Syncing completed assignments
 - [ ] Integrating with the bell schedule to hide assignments in list view after class is finished
 
 ##### Medium priority
