@@ -5,8 +5,10 @@ The only purpose of this wiki is to show the upcoming features.
 
 Todo
 ----
-##### Features in next update
+##### Features in the previous update
 - [x] Integrate Athena with website
+
+##### Features in next update
 - [ ] Modifying assignments
 
 ##### Features in update after the next one (tentative)
