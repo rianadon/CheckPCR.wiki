@@ -23,15 +23,14 @@ Todo
 
 ##### Medium priority
 - [ ] Switching the color theme in the navbar and anywhere else you see green
-- [ ] Adding new assignments
-- [ ] Switching days in list view
+- [ ] Loading additional months / weeks
 - [ ] Button to log out of PCR
 - [ ] Switching between month and week view in-app (in progress but horribly failing)
 
 ##### Low priority
-- [ ] Loading additional months / weeks
 - [ ] Showing the bell schedule and overlaying due assignments on top of that
 - [ ] Show summary of assignment on hover
+- [ ] Switching days in list view
 - [ ] Simplifying website's API
 
 ##### Completed
