@@ -6,14 +6,13 @@ The only purpose of this wiki is to show the upcoming features.
 Todo
 ----
 ##### Features in the previous update
-- [x] Integrate Athena with website
+- [x] Modifying assignments
 
 ##### Features in next update
-- [ ] Modifying assignments
+- [ ] Ability to add extra assignments / to do items
 
 ##### Features in update after the next one (tentative)
 - [ ] Showing modifications inside assignments in list and calendar view
-- [ ] Ability to add extra assignments / to do items
 
 ##### High priority
 - [ ] Integrating with the bell schedule to hide assignments in list view after class is finished
@@ -36,5 +35,6 @@ Todo
 - [ ] Simplifying website's API
 
 ##### Completed
+- [x] Integrate Athena with website
 - [x] Proxying GitHub API through website server
 - [x] Merging the view bug fixes in the openshift branch
