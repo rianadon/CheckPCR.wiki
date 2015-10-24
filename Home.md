@@ -12,10 +12,11 @@ Todo
 - [ ] Modifying assignments
 
 ##### Features in update after the next one (tentative)
-- [ ] Integrating with the bell schedule to hide assignments in list view after class is finished
 - [ ] Showing modifications inside assignments in list and calendar view
+- [ ] Ability to add extra assignments / to do items
 
 ##### High priority
+- [ ] Integrating with the bell schedule to hide assignments in list view after class is finished
 - [ ] Syncing
     - [ ] Modifications to assignments
     - [ ] completed assignments
