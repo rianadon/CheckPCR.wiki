@@ -13,9 +13,11 @@ Todo
 
 ##### Features in update after the next one (tentative)
 - [ ] Showing modifications inside assignments in list and calendar view
+- [ ] Custom colors in settings
 
 ##### High priority
 - [ ] Integrating with the bell schedule to hide assignments in list view after class is finished
+- [ ] Loading additional weeks / months
 - [ ] Syncing
     - [ ] Modifications to assignments
     - [ ] completed assignments
@@ -23,7 +25,6 @@ Todo
 
 ##### Medium priority
 - [ ] Switching the color theme in the navbar and anywhere else you see green
-- [ ] Loading additional months / weeks
 - [ ] Button to log out of PCR
 - [ ] Switching between month and week view in-app (in progress but horribly failing)
 
