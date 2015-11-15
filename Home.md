@@ -6,22 +6,25 @@ The only purpose of this wiki is to show the upcoming features.
 Todo
 ----
 ##### Features in the previous update
-- [x] Modifying assignments
+- [x] Ability to add extra assignments / to do items
 
-##### Features in next update
-- [ ] Ability to add extra assignments / to do items
+---------------------------
 
-##### Features in update after the next one (tentative)
+### Features in next update
 - [ ] Showing modifications inside assignments in list and calendar view
+- [ ] Button to show what had been changed between the two versions of an assignment (inside assignments)
 - [ ] Custom colors in settings
 
-##### High priority
+---------------------------
+
+##### Features in update after the next one (tentative)
 - [ ] Integrating with the bell schedule to hide assignments in list view after class is finished
+
+##### High priority
 - [ ] Loading additional weeks / months
 - [ ] Syncing
     - [ ] Modifications to assignments
     - [ ] completed assignments
-- [ ] Button to show what had been changed between the two versions of an assignment (inside assignments)
 
 ##### Medium priority
 - [ ] Switching the color theme in the navbar and anywhere else you see green
@@ -35,6 +38,7 @@ Todo
 - [ ] Simplifying website's API
 
 ##### Completed
+- [x] Modifying assignments
 - [x] Integrate Athena with website
 - [x] Proxying GitHub API through website server
 - [x] Merging the view bug fixes in the openshift branch
