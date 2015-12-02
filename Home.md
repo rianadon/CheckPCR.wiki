@@ -6,14 +6,14 @@ The only purpose of this wiki is to show the upcoming features.
 Todo
 ----
 ##### Features in the previous update
-- [x] Ability to add extra assignments / to do items
+- [ ] Showing modifications inside assignments in list and calendar view
+- [ ] Button to show what had been changed between the two versions of an assignment (inside assignments)
 
 ---------------------------
 
 ### Features in next update
-- [ ] Showing modifications inside assignments in list and calendar view
-- [ ] Button to show what had been changed between the two versions of an assignment (inside assignments)
 - [ ] Custom colors in settings
+- [ ] Adding separate panel for todo items
 
 ---------------------------
 
@@ -38,6 +38,7 @@ Todo
 - [ ] Simplifying website's API
 
 ##### Completed
+- [x] Ability to add extra assignments / to do items
 - [x] Modifying assignments
 - [x] Integrate Athena with website
 - [x] Proxying GitHub API through website server
