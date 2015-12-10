@@ -6,13 +6,13 @@ The only purpose of this wiki is to show the upcoming features.
 Todo
 ----
 ##### Features in the previous update
-- [ ] Showing modifications inside assignments in list and calendar view
-- [ ] Button to show what had been changed between the two versions of an assignment (inside assignments)
+- [x] Showing modifications inside assignments in list and calendar view
+- [x] Button to show what had been changed between the two versions of an assignment (inside assignments)
+- [x] Custom colors in settings
 
 ---------------------------
 
 ### Features in next update
-- [ ] Custom colors in settings
 - [ ] Adding separate panel for todo items
 
 ---------------------------
