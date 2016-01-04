@@ -20,7 +20,7 @@ Todo
 - [ ] Loading additional weeks / months (if possible...)
 - [ ] Syncing (going to take a while to implement)
     - [ ] Modifications to assignments
-    - [ ] completed assignments
+    - [x] completed assignments
 
 ##### High priority
 - [ ] Everything above
