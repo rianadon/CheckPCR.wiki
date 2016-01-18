@@ -11,19 +11,20 @@ Todo
 ---------------------------
 
 ### Features in next update
-- [ ] Integrating with the upper school bell schedule to hide assignments in list view after class is finished
 - [ ] Avoiding showing assignments after school is done
+- [ ] Switching days in list view
+- [ ] Bringing up list view for a date by double clicking / long tapping a date in calendar view
 
 ---------------------------
 
 ##### Features in update after the next one (tentative)
+
+##### High priority
+- [ ] Integrating with the upper school bell schedule to hide assignments in list view after class is finished (doing this when the pilot schedule ends)
 - [ ] Loading additional weeks / months (if possible...)
 - [ ] Syncing (going to take a while to implement)
     - [ ] Modifications to assignments
     - [x] completed assignments
-
-##### High priority
-- [ ] Everything above
 
 ##### Medium priority
 - [ ] Switching the color theme in the navbar and anywhere else you see green
@@ -33,7 +34,6 @@ Todo
 ##### Low priority
 - [ ] Showing the bell schedule and overlaying due assignments on top of that
 - [ ] Show summary of assignment on hover
-- [ ] Switching days in list view
 - [ ] Simplifying website's API
 
 ##### Completed
