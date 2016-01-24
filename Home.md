@@ -6,25 +6,24 @@ The only purpose of this wiki is to show the upcoming features.
 Todo
 ----
 ##### Features in the previous update
-- [x] Adding separate panel for todo items
+- [x] Avoiding showing assignments after school is done
+- [x] Switching days in list view
+- [x] Bringing up list view for a date by double clicking / long tapping a date in calendar view
 
 ---------------------------
 
 ### Features in next update
-- [ ] Avoiding showing assignments after school is done
-- [ ] Switching days in list view
-- [ ] Bringing up list view for a date by double clicking / long tapping a date in calendar view
+- [ ] Loading additional weeks / months (if possible...)
 
 ---------------------------
 
 ##### Features in update after the next one (tentative)
-
-##### High priority
-- [ ] Integrating with the upper school bell schedule to hide assignments in list view after class is finished (doing this when the pilot schedule ends)
-- [ ] Loading additional weeks / months (if possible...)
 - [ ] Syncing (going to take a while to implement)
     - [ ] Modifications to assignments
     - [x] completed assignments
+
+##### High priority
+- [ ] Integrating with the upper school bell schedule to hide assignments in list view after class is finished (doing this when the pilot schedule ends)
 
 ##### Medium priority
 - [ ] Switching the color theme in the navbar and anywhere else you see green
@@ -37,6 +36,7 @@ Todo
 - [ ] Simplifying website's API
 
 ##### Completed
+- [x] Adding separate panel for todo items
 - [x] Showing modifications inside assignments in list and calendar view
 - [x] Button to show what had been changed between the two versions of an assignment (inside assignments)
 - [x] Custom colors in settings
