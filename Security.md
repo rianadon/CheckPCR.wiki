@@ -16,6 +16,9 @@ Because the browser is always sending requests to Check PCR's server, it can ret
 You'll have to trust me on this one, but if you set it to not remember you, the program will just send a request to PCR, then remove all the formatting that makes the page look pretty and not just a blob of text, and send a blob of text (more specifically a JSON document) back.
 If you set it to remember you, it will encrypt your username and password and store them on the server. If it detects that you are not logged in, it will decrypt them, send them to PCR, and proceed as above.
 
+##### Why does the extension work?
+Chrome extensions can request special permissions that ordinary websites can't have. For example, ad blockers require permission to modify any webpage you visit so they can delete ads. Because I didn't publish Check PCR on the Chrome Web Store, you won't see any notice like this, but if you look at the [extension manifest](https://github.com/19RyanA/CheckPCR/blob/master/manifest.json), you'll see that under permissions PCR is listed, and this allows the extension to access PCR.
+
 The main code
 -------------
 
