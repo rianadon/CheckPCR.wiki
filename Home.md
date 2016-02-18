@@ -11,17 +11,19 @@ Todo
 ---------------------------
 
 ### Features in next update
-- [ ] Loading additional weeks / months (if possible...)
+- [ ] Loading additional weeks / months
 
 ---------------------------
 
 ##### Features in update after the next one (tentative)
-- [ ] Syncing (going to take a while to implement)
-    - [ ] Modifications to assignments
-    - [x] completed assignments
+- [ ] Switch from Parse to Firebase
+- [ ] Option to display tasks in the same color as similar assignments
 
 ##### High priority
 - [ ] Integrating with the upper school bell schedule to hide assignments in list view after class is finished (doing this when the pilot schedule ends)
+- [ ] Syncing (going to take a while to implement)
+    - [ ] Modifications to assignments
+    - [x] completed assignments
 
 ##### Medium priority
 - [ ] Switching the color theme in the navbar and anywhere else you see green
