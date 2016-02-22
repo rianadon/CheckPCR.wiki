@@ -20,7 +20,7 @@ Todo
 - [ ] Option to display tasks in the same color as similar assignments
 
 ##### High priority
-- [ ] Integrating with the upper school bell schedule to hide assignments in list view after class is finished (doing this when the pilot schedule ends)
+- [ ] Integrating with the upper school bell schedule to hide assignments in list view after class is finished
 - [ ] Syncing (going to take a while to implement)
     - [ ] Modifications to assignments
     - [x] completed assignments
