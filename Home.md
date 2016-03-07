@@ -6,7 +6,7 @@ The only purpose of this wiki is to show the upcoming features and talk about se
 Todo
 ----
 ##### Features in the previous update
-- [x] Switching between month and week view in-app (finally got it working!)
+- [x] Option to display tasks in the same color as similar assignments
 
 ---------------------------
 
@@ -17,7 +17,6 @@ Todo
 
 ##### Features in update after the next one (tentative)
 - [ ] Switch from Parse to Firebase
-- [ ] Option to display tasks in the same color as similar assignments
 
 ##### High priority
 - [ ] Integrating with the upper school bell schedule to hide assignments in list view after class is finished
@@ -35,6 +34,7 @@ Todo
 - [ ] Simplifying website's API
 
 ##### Completed
+- [x] Switching between month and week view in-app (finally got it working!)
 - [x] Avoiding showing assignments after school is done
 - [x] Switching days in list view
 - [x] Bringing up list view for a date by double clicking / long tapping a date in calendar view
