@@ -7,6 +7,7 @@ Stuff that will get done soon
 -----------------------------
 - [ ] Switch from Parse to Firebase
 - [ ] Button to log out of PCR
+- [ ] Make a few more directories so there aren't so many files dumped into the project root
 
 
 Stuff that will probably never get done
