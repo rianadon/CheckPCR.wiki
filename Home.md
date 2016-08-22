@@ -3,20 +3,18 @@ Welcome to the Check PCR wiki!
 Most of the information that you need is on the home page.
 The only purpose of this wiki is to show the upcoming features and talk about security.
 
-Todo
-----
-##### Features in the previous update
-- [x] Option to display tasks in the same color as similar assignments
-
----------------------------
-
-### Features in next update
-- [ ] Loading additional weeks / months
-
----------------------------
-
-##### Features in update after the next one (tentative)
+Stuff that will get done soon
+-----------------------------
 - [ ] Switch from Parse to Firebase
+- [ ] Button to log out of PCR
+
+
+Stuff that will probably never get done
+---------------------------------------
+If you really want one of these implemented, feel free to submit a PR or create an issue with a decent outline/start on the code.
+
+### Very high priority
+- [ ] Loading additional weeks / months
 
 ##### High priority
 - [ ] Integrating with the upper school bell schedule to hide assignments in list view after class is finished
@@ -26,14 +24,15 @@ Todo
 
 ##### Medium priority
 - [ ] Switching the color theme in the navbar and anywhere else you see green
-- [ ] Button to log out of PCR
 
 ##### Low priority
 - [ ] Showing the bell schedule and overlaying due assignments on top of that
 - [ ] Show summary of assignment on hover
 - [ ] Simplifying website's API
 
-##### Completed
+Stuff that is done
+------------------
+- [x] Option to display tasks in the same color as similar assignments
 - [x] Switching between month and week view in-app (finally got it working!)
 - [x] Avoiding showing assignments after school is done
 - [x] Switching days in list view
