@@ -9,6 +9,11 @@ Stuff that will get done soon
 - [ ] Button to log out of PCR
 - [ ] Make a few more directories so there aren't so many files dumped into the project root
 
+Stuff I want to get done
+------------------------
+
+- [ ] Move from coffeescript to typescript (decaffeinate) and split code up into multiple files
+- [ ] Month view switching equivalent to list view day switching
 
 Stuff that will probably never get done
 ---------------------------------------
