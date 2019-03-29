@@ -3,30 +3,15 @@ Welcome to the Check PCR wiki!
 Most of the information that you need is on the home page.
 The only purpose of this wiki is to show the upcoming features and talk about security.
 
-Stuff that will get done soon
------------------------------
-- [ ] Switch from Parse to Firebase
-- [ ] Button to log out of PCR
-- [ ] Make a few more directories so there aren't so many files dumped into the project root
-
-Stuff I want to get done
-------------------------
-
-- [ ] Move from coffeescript to typescript (decaffeinate) and split code up into multiple files
-- [ ] Month view switching equivalent to list view day switching
-
 Stuff that will probably never get done
 ---------------------------------------
 If you really want one of these implemented, feel free to submit a PR or create an issue with a decent outline/start on the code.
-
-### Very high priority
-- [ ] Loading additional weeks / months
 
 ##### High priority
 - [ ] Integrating with the upper school bell schedule to hide assignments in list view after class is finished
 - [ ] Syncing (going to take a while to implement)
     - [ ] Modifications to assignments
-    - [x] completed assignments
+    - [ ] completed assignments
 
 ##### Medium priority
 - [ ] Switching the color theme in the navbar and anywhere else you see green
@@ -38,6 +23,10 @@ If you really want one of these implemented, feel free to submit a PR or create 
 
 Stuff that is done
 ------------------
+- [x] Month view switching equivalent to list view day switching
+- [x] Move from coffeescript to typescript (decaffeinate) and split code up into multiple files
+- [x] Button to log out of PCR
+- [x] Make a few more directories so there aren't so many files dumped into the project root
 - [x] Option to display tasks in the same color as similar assignments
 - [x] Switching between month and week view in-app (finally got it working!)
 - [x] Avoiding showing assignments after school is done
